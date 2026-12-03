@@ -1,0 +1,13 @@
+side,metric,test,comparison,z,raw_p,holm_p,stars
+P,AMD2,Dunn post-hoc with Holm correction,MEP+ vs MEP-,-2.040373486289796,0.04131314060070377,0.04131314060070377,*
+P,AMD2,Dunn post-hoc with Holm correction,MEP+ vs OC,2.742506645432682,0.006097221614858394,0.012194443229716788,*
+P,AMD2,Dunn post-hoc with Holm correction,MEP- vs OC,4.368596248487631,1.2504770483921926e-05,3.751431145176578e-05,***
+P,Initial direction error,Dunn post-hoc with Holm correction,MEP+ vs MEP-,-1.9942700297629703,0.04612255264888497,0.04612255264888497,*
+P,Initial direction error,Dunn post-hoc with Holm correction,MEP+ vs OC,2.7881038767638824,0.005301754093441774,0.010603508186883548,*
+P,Initial direction error,Dunn post-hoc with Holm correction,MEP- vs OC,4.367043797795206,1.2593948086657096e-05,3.778184425997129e-05,***
+P,Endpoint angular deviation,Dunn post-hoc with Holm correction,MEP+ vs MEP-,-1.2377004867586425,0.21582713860532032,0.21582713860532032,
+P,Endpoint angular deviation,Dunn post-hoc with Holm correction,MEP+ vs OC,3.6333208477812535,0.0002797967394387326,0.0005595934788774652,***
+P,Endpoint angular deviation,Dunn post-hoc with Holm correction,MEP- vs OC,4.429141825492257,9.460879457621465e-06,2.8382638372864394e-05,***
+P,SPARC,Dunn post-hoc with Holm correction,MEP+ vs MEP-,2.599525664166433,0.009335269774131036,0.009335269774131036,**
+P,SPARC,Dunn post-hoc with Holm correction,MEP+ vs OC,-2.868177063491844,0.004128444170192692,0.008256888340385383,**
+P,SPARC,Dunn post-hoc with Holm correction,MEP- vs OC,-5.00044368030514,5.719853497043445e-07,1.7159560491130335e-06,***

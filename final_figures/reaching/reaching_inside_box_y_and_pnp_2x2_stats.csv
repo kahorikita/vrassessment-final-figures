@@ -1,0 +1,5 @@
+Panel,Overall test,MEP+ vs MEP-,MEP+ vs OC,MEP- vs OC
+Inside-box Y: With support,Kruskal-Wallis p=1.09e-05***,0.000282***,0.266,1.74e-05***
+Inside-box Y: Without support,Kruskal-Wallis p=2.72e-06***,0.00787**,0.00815**,1.24e-06***
+P/NP ratio: With support,Mann-Whitney p=2.3e-05***,2.3e-05***,not plotted,not plotted
+P/NP ratio: Without support,Mann-Whitney p=0.0005***,0.0005***,not plotted,not plotted

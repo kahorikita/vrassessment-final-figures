@@ -1,0 +1,8 @@
+FM-UE Holm-corrected correlation analysis
+========================================
+
+This analysis tests two Spearman correlations with FM-UE paretic-side score:
+1. Control AMD2, paretic-side control session.
+2. Reaching P/NP without support, primary inside-box depth metric.
+
+Holm correction is applied across the two raw Spearman p-values as one family.

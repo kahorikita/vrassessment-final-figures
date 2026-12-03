@@ -1,0 +1,57 @@
+metric_key,metric_label,subject_id,group,fm_ue_paretic,value
+control_amd2,Control AMD2,ID024,MEP+,43.0,9.707692624630768
+control_amd2,Control AMD2,ID025,MEP+,65.0,7.906532010268259
+control_amd2,Control AMD2,ID026,MEP-,8.0,29.033404411416605
+control_amd2,Control AMD2,ID027,MEP+,55.0,6.52861894750657
+control_amd2,Control AMD2,ID030,MEP+,33.0,30.743549237029466
+control_amd2,Control AMD2,ID031,MEP+,33.0,8.531197727766674
+control_amd2,Control AMD2,ID032,MEP+,40.0,3.7380616862396003
+control_amd2,Control AMD2,ID033,MEP-,10.0,34.0854344228038
+control_amd2,Control AMD2,ID034,MEP-,21.0,6.6882458746603675
+control_amd2,Control AMD2,ID035,MEP-,10.0,7.8280056480614055
+control_amd2,Control AMD2,ID036,MEP+,61.0,5.241516094293429
+control_amd2,Control AMD2,ID038,MEP+,57.0,4.424966682500243
+control_amd2,Control AMD2,ID039,MEP+,48.0,13.287129532623112
+control_amd2,Control AMD2,ID041,MEP+,66.0,3.7895288842638752
+control_amd2,Control AMD2,ID042,MEP+,43.0,17.0495498339693
+control_amd2,Control AMD2,ID057,MEP-,20.0,30.425611368963587
+control_amd2,Control AMD2,ID058,MEP+,40.0,8.286406416323024
+control_amd2,Control AMD2,ID064,MEP-,17.0,9.967314012917006
+control_amd2,Control AMD2,ID066,MEP+,61.0,21.688380092796447
+control_amd2,Control AMD2,ID067,MEP+,48.0,16.803747965678255
+control_amd2,Control AMD2,ID068,MEP-,17.0,19.76497992944461
+control_amd2,Control AMD2,ID069,MEP-,13.0,14.663020855924005
+control_amd2,Control AMD2,ID070,MEP+,57.0,4.005787832190118
+control_amd2,Control AMD2,ID071,MEP+,61.0,10.69099046879271
+control_amd2,Control AMD2,ID073,MEP+,26.0,18.016793900630738
+control_amd2,Control AMD2,ID074,MEP-,23.0,14.491104281921798
+control_amd2,Control AMD2,ID075,MEP-,13.0,37.76612382557138
+control_amd2,Control AMD2,ID076,MEP-,14.0,46.12275048273078
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID024,MEP+,43.0,0.6465925763084823
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID025,MEP+,65.0,0.951957051590276
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID027,MEP+,55.0,0.5330568787645139
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID030,MEP+,33.0,0.6662090352047282
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID031,MEP+,33.0,0.16034473877991737
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID032,MEP+,40.0,0.45699831870426555
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID036,MEP+,61.0,0.7504432286264388
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID038,MEP+,57.0,1.0280061633676845
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID039,MEP+,48.0,0.29580138322293004
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID041,MEP+,66.0,1.0446708282853623
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID042,MEP+,43.0,0.7887890276453885
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID058,MEP+,40.0,0.2845940266821275
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID066,MEP+,61.0,1.0597391610634832
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID067,MEP+,48.0,0.3941285337154044
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID070,MEP+,57.0,1.0193445100458514
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID071,MEP+,61.0,0.800180140984591
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID073,MEP+,26.0,0.05915033065241036
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID026,MEP-,8.0,0.04035720390361677
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID033,MEP-,10.0,0.05153076896512239
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID034,MEP-,21.0,0.22604753486544885
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID035,MEP-,10.0,0.2764508597277049
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID057,MEP-,20.0,0.6528019030499819
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID064,MEP-,17.0,0.06107462583119887
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID068,MEP-,17.0,0.1332706880062066
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID069,MEP-,13.0,0.20048825358974287
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID074,MEP-,23.0,0.15573541433926869
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID075,MEP-,13.0,0.0360684228242115
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,ID076,MEP-,14.0,0.20581905812413337

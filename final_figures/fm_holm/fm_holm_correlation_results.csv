@@ -1,0 +1,3 @@
+metric_key,metric_label,n,spearman_rho,raw_p,holm_p,holm_stars,holm_significant_0.05
+control_amd2,Control AMD2,28,-0.5515358337159422,0.0023477468547318725,0.0023477468547318725,**,True
+reaching_pnp_without_support_inside_box,Reaching P/NP without support,28,0.8484112352638374,1.1826868215050693e-08,2.3653736430101387e-08,***,True
