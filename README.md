@@ -19,6 +19,10 @@ The scripts do not copy or modify the raw data. Outputs are written to:
 The `final_figures/` subfolder contains the generated figures and companion
 statistics files included with this handoff.
 
+The `examples/` subfolder contains an example output from the selected-
+trajectory script: `ID025_maximum_distance_trajectories.png` (with matching
+SVG and point-level CSV files).
+
 ## Recommended run order
 
 ### 1. Install the Python environment
